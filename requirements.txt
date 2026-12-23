@@ -1,0 +1,27 @@
+# Coleta e Parsing
+httpx>=0.27.0
+beautifulsoup4>=4.12.3
+lxml>=5.2.0
+
+# Dados e Armazenamento Analitico
+pandas>=2.2.0
+duckdb>=1.1.0
+pyarrow>=17.0.0
+
+# Fontes Abertas (Economia e Noticias)
+wbgapi>=1.0.12
+yfinance>=0.2.48
+gdeltdoc>=1.5.0
+
+# Normalizacao de Entidades
+rapidfuzz>=3.9.0
+
+# Machine Learning e Explicabilidade
+scikit-learn>=1.5.0
+lightgbm>=4.5.0
+shap>=0.46.0
+
+# API Backend
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0

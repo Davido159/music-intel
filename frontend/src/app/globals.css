@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f4f1ea;
+  --paper-alt: #ece7dc;
+  --ink: #121212;
+  --ink-muted: #57534e;
+  --rule: #c9c2b2;
+  --rule-strong: #121212;
+  --kr: #0b4f6c;
+  --jp: #9e2a2b;
+  --th: #b5651d;
+}
+
+html,
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-feature-settings: "tnum" 1, "cv02" 1;
+}
+
+.font-editorial {
+  font-family: var(--font-newsreader), Georgia, "Times New Roman", serif;
+}
+
+.font-sans-ui {
+  font-family: var(--font-ibm-sans), system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-num {
+  font-family: var(--font-ibm-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Regras finas de jornal / broadsheet */
+.rule-box {
+  border: 1px solid var(--rule);
+}
+
+.rule-top-strong {
+  border-top: 2px solid var(--rule-strong);
+}

@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Data & Databases
+data/raw/
+data/processed/
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.parquet
+
+# Secrets
+.env
+.env.local
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS
+.DS_Store
+Thumbs.db
